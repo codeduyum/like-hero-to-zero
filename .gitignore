@@ -1,0 +1,15 @@
+# Maven-Build-Ausgabe
+target/
+
+# Eclipse: projektbezogene, rechnerspezifische Metadaten
+.settings/
+.classpath
+.project
+.factorypath
+
+# Visual Studio Code
+.vscode/
+
+# Windows-Explorer-Artefakte
+Thumbs.db
+desktop.ini
